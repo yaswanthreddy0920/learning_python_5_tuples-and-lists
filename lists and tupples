@@ -1,0 +1,30 @@
+lst = [1,12,31,24,5,36,7,48,19,10]
+print (lst)
+lst.append(11) #append is used to add element at the end of the list
+print (lst)
+lst.insert(0,6) #insert is used to add element at the specific position
+print(lst)
+lst.remove(11) #remove is used to remove element from the list
+print(lst)
+lst.pop(2) #pop is used to remove element from the list at the specific position
+print(lst)
+lst.reverse() #reverse is used to reverse the list
+print(lst)
+lst.sort() #sort is used to sort the list
+print(lst)
+lst.clear() #clear is used to clear the list
+print(lst)
+lst.extend([1,2,3,4,5,6,7,8,9,10]) #extend is used to add multiple elements at the end of the list
+print(lst)
+print(lst.index(5))
+#tuple
+tup = (1,2,3,4,5,6,7,8,9,10)
+print (tup)
+print(tup.count(5))#count is used to count the number of times the element is present in the tuple
+countries = ("Spain", "Italy", "India", "England", "Germany")
+temp = list(countries)
+temp.append("England")#append is used to add element at the end of the tuple
+temp.pop(3)#pop is used to remove element from the tuple at the specific position
+temp[2] = "Finland"#update is used to update the element in the tuple
+countries = tuple(temp)
+print(countries)
